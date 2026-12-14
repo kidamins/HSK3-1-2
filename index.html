@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新HSK教程 3 · บทที่ 1–2 · ชีทเรียน ม.6</title>
+<script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.26.0/dist/index.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700&family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ECEEE9;--ink:#1c1f24;--mute:#5d6470;--seal:#b3261e;--gold:#a8832f;--acc:#1f3b57;--card:#f8f9f6;--ok:#2e7d4f}
+body[data-l="2"]{--acc:#8e2a22}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Noto Sans Thai",sans-serif}
+.zh{font-family:"Noto Serif SC",serif}
+header{background:var(--acc);color:#fff;padding:28px 20px 20px;transition:background .3s}
+.wrap{max-width:900px;margin:0 auto}
+h1{margin:0;font:400 clamp(34px,7vw,56px)/1.1 "Ma Shan Zheng","Noto Serif SC",serif;display:flex;align-items:center;gap:14px}
+.seal{background:var(--seal);color:#fff;font:700 15px/1.2 "Noto Serif SC",serif;padding:8px 6px;border-radius:3px;writing-mode:vertical-rl;letter-spacing:2px}
+header p{margin:8px 0 0;opacity:.85}
+nav{display:flex;gap:8px;margin-top:18px}
+nav button{flex:1;padding:12px;border:2px solid #ffffff66;background:transparent;color:#fff;font:600 16px "Noto Sans Thai";border-radius:6px;cursor:pointer}
+nav button[aria-pressed=true]{background:#fff;color:var(--acc)}
+nav button:focus-visible,.c:focus-visible,.o:focus-visible,.tg:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:900px;margin:0 auto;padding:8px 16px 60px}
+h2{font:700 22px "Noto Serif SC","Noto Sans Thai",serif;color:var(--acc);margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
+.goal li{margin:4px 0}
+.st{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.st b{color:var(--seal);white-space:nowrap}
+.bar{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.tg{padding:6px 14px;border:1.5px solid var(--acc);background:none;color:var(--acc);border-radius:20px;font:600 14px "Noto Sans Thai";cursor:pointer}
+.tg[aria-pressed=true]{background:var(--acc);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.c{background:var(--card);border:1px solid #cfd3cc;border-top:4px solid var(--acc);border-radius:4px;padding:10px 8px;text-align:center;cursor:pointer;font:inherit;color:inherit;min-height:104px}
+.c .h{font-size:26px;line-height:1.3}
+.c .p{font-size:13px;color:var(--mute)}
+.c .t{display:none;font-size:14px;margin-top:4px;color:var(--seal);font-weight:600}
+.c.on .t,.all .c .t{display:block}
+.hp .p{visibility:hidden}.hp .c:hover .p,.hp .c.on .p{visibility:visible}
+.g{background:var(--card);border-left:5px solid var(--seal);padding:14px 18px;margin:12px 0;border-radius:0 4px 4px 0}
+.g h3{margin:0 0 4px;font:700 18px "Noto Serif SC","Noto Sans Thai",serif}
+.pat{display:inline-block;background:var(--acc);color:#fff;padding:2px 12px;border-radius:3px;margin:4px 0;font-size:17px}
+.g ul{margin:6px 0 0;padding:0;list-style:none}
+.g li{padding:4px 0;border-top:1px dashed #cfd3cc}
+.g li .zh{font-size:18px;display:block}.g li span:last-child{font-size:14px;color:var(--mute)}
+.q{background:var(--card);padding:14px 18px;margin:12px 0;border-radius:4px;border:1px solid #cfd3cc}
+.q>p{margin:0 0 8px;font-weight:600}
+.os{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.o{padding:9px;border:1.5px solid #b8bdb5;background:#fff;border-radius:4px;font:inherit;font-size:17px;cursor:pointer}
+.o.r{border-color:var(--ok);background:#e3f2e8}.o.w{border-color:var(--seal);background:#f9e3e1}
+.ex{display:none;margin-top:8px;font-size:14px;color:var(--mute)}.done .ex{display:block}
+#sc{font:700 18px "Noto Sans Thai";color:var(--acc)}
+.tx h3{margin:22px 0 4px;font:700 17px "Noto Serif SC","Noto Sans Thai",serif;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.ln{display:grid;grid-template-columns:4.6em 1fr auto;gap:2px 10px;align-items:start;padding:8px 6px;border-top:1px dashed #cfd3cc}
+.sp{color:var(--seal);font:700 14px "Noto Serif SC",serif;padding-top:8px}
+.zl{font-size:21px;line-height:2.1;cursor:pointer}
+rt{font:400 11px "Noto Sans Thai";color:var(--mute)}
+#dl:not(.py) rt{display:none}
+.th{grid-column:2/4;display:none;font-size:14px;color:var(--mute)}
+#dl.tt .th,.ln.on .th{display:block}
+.sd,.pl{border:1.5px solid var(--acc);background:none;color:var(--acc);border-radius:20px;cursor:pointer;font:600 14px "Noto Sans Thai";padding:4px 12px}
+.sd:focus-visible,.pl:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ln.now{background:#dfe6ee}
+audio{display:block;width:100%;max-width:440px;margin:6px 0 4px;height:40px}
+.va{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 16px;margin-bottom:12px}
+.va label{font-size:14px;color:var(--mute)}
+.hint{font-size:14px;color:var(--mute);margin:0 0 8px}
+@media(max-width:520px){.st{grid-template-columns:1fr}.ln{grid-template-columns:1fr auto}.sp{grid-column:1/3;padding:0}.th{grid-column:1/3}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-l="1">
+<header><div class="wrap">
+<h1><span class="seal">ม.6</span>新HSK教程 3</h1>
+<p>ชีทเรียนภาษาจีน · บทที่ 1–2 · บทสนทนา ศัพท์ ไวยากรณ์ และแบบทดสอบ</p>
+<nav aria-label="เลือกบท">
+<button aria-pressed="true" data-n="1"><span class="zh">第1课</span> ไปรับที่สนามบิน</button>
+<button aria-pressed="false" data-n="2"><span class="zh">第2课</span> สั่งอาหาร</button>
+</nav></div></header>
+<main id="m" aria-live="polite"></main>
+<script>
+const D={
+1:{zh:"我们去机场接你们",goal:["ใช้คำขยายหลายตัว (多项定语) บรรยายลักษณะคนหรือสิ่งของ","รับมือสถานการณ์ของหาย","ใช้สรรพนามคำถามแบบไม่ใช่คำถาม บอกคน สิ่งของ สถานที่ที่ไม่ระบุ"],
+story:["หลิวหมิงเห็นรูปหลี่เหวินแล้วนึกว่าเป็นหยางทงเล่อ เพราะหน้าตาคล้ายกัน ทั้งสองจึงชวนกันไปรับเพื่อนที่สนามบิน","ที่จุดรับกระเป๋า กระเป๋าของไป๋เจียเยว่ยังไม่ออกมา เธอร้อนใจ จึงไปถามที่เคาน์เตอร์บริการ","หลิวหมิงกับหวังอี้เสวี่ยยืนรอตรงกลางห้องโถง และสังเกตเห็นหลี่เหวิน (สูง ผมสั้น ใส่ดำ)","หลี่เหวินเขียนไดอารี่: เจอพี่สาวอาจารย์หวัง ได้รับความช่วยเหลือจนเจอกระเป๋า และตอนเย็นได้ทานอาหารจีน"],
+v:"以为|yǐwéi|คิดว่า;像|xiàng|คล้าย;长|zhǎng|มีหน้าตา/เติบโต;身高|shēngāo|ส่วนสูง;米|mǐ|เมตร;瘦|shòu|ผอม;接|jiē|รับ (คน);行李|xíngli|สัมภาระ;丢|diū|ทำหาย;箱子|xiāngzi|กระเป๋าเดินทาง;号码|hàomǎ|หมายเลข;好像|hǎoxiàng|ดูเหมือนว่า;重要|zhòngyào|สำคัญ;着急|zháojí|ร้อนใจ;护照|hùzhào|หนังสือเดินทาง;服务台|fúwùtái|เคาน์เตอร์บริการ;应该|yīnggāi|ควรจะ;站|zhàn|ยืน;中间|zhōngjiān|ตรงกลาง;短|duǎn|สั้น;头发|tóufa|ผม;年轻|niánqīng|อ่อนวัย;发现|fāxiàn|พบ;不见|bújiàn|หายไป;带|dài|พา/นำ/มี;帮助|bāngzhù|ช่วยเหลือ;照片|zhàopiàn|รูปถ่าย",
+g:[["看上去 / 看起来","บรรยายรูปลักษณ์หรือสภาพของคนหรือสิ่งของ",["他们看上去有点儿像。|พวกเขาดูคล้ายกันนิดหน่อย","这些菜看起来都很好吃。|อาหารพวกนี้ดูน่ากินทั้งนั้น","那个新来的老师看上去很年轻。|ครูที่มาใหม่ดูอ่อนวัยมาก"]],
+["哪儿 / 什么 / 谁 / 哪 (ไม่ใช่คำถาม)","ใช้ในประโยคบอกเล่า หมายถึงสถานที่ สิ่งของ หรือคนที่ไม่ทราบ หรือไม่จำเป็นต้องระบุ",["我好像在哪儿看到过这个箱子。|ฉันเหมือนเคยเห็นกระเป๋าใบนี้ที่ไหนสักแห่ง","你吃点儿什么再走吧。|กินอะไรหน่อยแล้วค่อยไปเถอะ","我们哪天一起去踢足球吧。|วันไหนสักวันไปเตะบอลด้วยกันเถอะ"]],
+["多项定语 (คำขยายหลายตัว)","คำนามหลักมีคำขยายได้หลายตัว เรียงตามเวลา/สถานที่ → การกระทำ/สภาพ → ลักษณะเฉพาะ",["李文是那个穿着黑衣服的短头发的年轻人吗?|หลี่เหวินคือคนหนุ่มผมสั้นที่ใส่เสื้อดำนั่นใช่ไหม","昨天和家月一起看电影的两个人是我的朋友。|สองคนที่ดูหนังกับเจียเยว่เมื่อวานเป็นเพื่อนฉัน","我那件新买的白色的衣服在哪儿?|เสื้อสีขาวตัวใหม่ของฉันอยู่ที่ไหน"]]],
+q:[["我还___是同乐呢，他们看上去有点儿像。",["以为","应该","带","接"],0,"以为 = คิดว่า (แต่ความจริงไม่ใช่)"],
+["我的护照___了，我很着急。",["站","丢","像","长"],1,"丢 = ทำหาย"],
+["ข้อใด “哪儿” ไม่ใช่คำถาม?",["你去哪儿?","我好像在哪儿看到过他。","哪儿是服务台?","你住在哪儿?"],1,"ประโยคที่ 2 เป็นประโยคบอกเล่า หมายถึง 'ที่ไหนสักแห่ง'"],
+["刘明为什么要站到中间?",["旁边人太多","他看见白家月了","这样白家月好找他们"],2,"站到中间 เพื่อให้เพื่อนหาเจอง่าย"],
+["这些菜看起来都很___。",["好吃","好久","以为","年轻"],0,"看起来 + คุณศัพท์ บรรยายสภาพที่มองเห็น"]]},
+2:{zh:"你们想吃什么就点什么",goal:["พูดเรื่องรายการอาหาร การบริการ และนิสัยการกิน","ใช้สรรพนามคำถามชี้ถึงคนหรือสิ่งใดก็ได้","รู้จักเครื่องใช้บนโต๊ะอาหารของคนจีน"],
+story:["ทั้งสี่คนสั่งอาหารที่ร้าน ไป๋เจียเยว่หิวและกระหาย อยากดื่มชาเขียวและกินเกี๊ยว","หวังอี้เสวี่ยขอตะเกียบ ช้อน และชาม ร้านบริการดี อาหารอร่อย และพนักงานให้ผลไม้ฟรี","ไป๋เจียเยว่ชอบข้าวมันไก่ อยากมากินอีก หวังอี้เสวี่ยบอกว่าสั่งเดลิเวอรีได้ ไม่ต้องถือเมนู","หลี่เหวินเขียนไดอารี่ ตอนอยู่ต่างประเทศแทบไม่ได้ทำอาหาร ตอนนี้ดีใจที่ได้กินฝีมือแม่"],
+v:"菜单|càidān|เมนู;又|yòu|และก็/อีกทั้ง;饿|è|หิว;渴|kě|กระหายน้ำ;客气|kèqi|เกรงใจ;饮料|yǐnliào|เครื่องดื่ม;好久|hǎojiǔ|นานมาก;服务|fúwù|บริการ;员|yuán|พนักงาน;双|shuāng|คู่;筷子|kuàizi|ตะเกียบ;勺子|sháozi|ช้อน;碗|wǎn|ชาม;马上|mǎshàng|ทันที;热情|rèqíng|อบอุ่น;尝|cháng|ชิม;记|jì|จำ;用|yòng|ใช้/กิน/ดื่ม;鸡|jī|ไก่;张|zhāng|ลักษณนามของแผ่น/รูป;不用|búyòng|ไม่ต้อง;选|xuǎn|เลือก;外卖|wàimài|เดลิเวอรี;方便|fāngbiàn|สะดวก;蛋糕|dàngāo|เค้ก;只|zhǐ|เพียง;方便面|fāngbiànmiàn|บะหมี่กึ่งสำเร็จรูป;简单|jiǎndān|ง่าย",
+g:[["又 + คุณศัพท์ + 又 + คุณศัพท์","บอกว่าคนหรือสิ่งของมีสองลักษณะพร้อมกัน ใช้กับคำคุณศัพท์",["我现在还真是又饿又渴。|ตอนนี้ฉันทั้งหิวทั้งกระหายจริงๆ","那个女孩儿又高又漂亮。|เด็กผู้หญิงคนนั้นทั้งสูงทั้งสวย","这个饭馆的菜又便宜又好吃。|อาหารร้านนี้ทั้งถูกทั้งอร่อย"]],
+["谁 / 什么 / 哪 / 哪儿 / 怎么 + 都","ชี้ถึง ‘ใครก็ได้ สิ่งใดก็ได้’ มักใช้คู่กับ 都",["哪个菜都好吃。|เมนูไหนก็อร่อย","这次旅游，我去哪儿都可以。|ทริปนี้ไปที่ไหนก็ได้","你想什么时候来都没问题。|จะมาเมื่อไหร่ก็ไม่มีปัญหา"]],
+["สรรพนามคำถามซ้ำสองตัว + 就","ตัวหน้าและตัวหลังอ้างถึงสิ่งเดียวกัน ถ้าประธานต่างกัน ประธานตัวหลังวางไว้หน้า 就",["你们想吃什么就吃什么。|อยากกินอะไรก็กินอย่างนั้น","你觉得哪个好看就买哪个。|คิดว่าอันไหนสวยก็ซื้ออันนั้น","你想去哪儿，我们就去哪儿。|คุณอยากไปที่ไหน เราก็ไปที่นั่น"]]],
+q:[["那个女孩儿___高___漂亮。",["又…又","就…就","都…都","才…才"],0,"又…又… ใช้เชื่อมสองลักษณะพร้อมกัน"],
+["___个菜都好吃。 (เมนูไหนก็อร่อย)",["哪","谁","怎么","几"],0,"哪 + 个 + 都 = ตัวไหนก็…"],
+["你们想吃什么___吃什么。",["就","都","又","才"],0,"สรรพนามคำถามซ้ำสองตัว ต้องมี 就 เชื่อมอนุประโยค"],
+["服务员，再给我们拿一双___、一个勺子和一个碗。",["筷子","菜单","外卖","蛋糕"],0,"双 เป็นลักษณนามของคู่ ตรงกับ 筷子"],
+["李文为什么好几天只吃方便面?",["他很喜欢方便面","快考试了，又忙又累，没时间出去吃饭","家里有很多吃的"],1,"ตามบทอ่านตอนที่ 4 ใกล้สอบ ทั้งเหนื่อยและไม่มีเวลา"]]}
+};
+const N={刘:'刘明',雪:'王一雪',月:'白家月',文:'李文',服:'服务员'};
+const T={
+1:[["课文1 · คุยกันที่บ้าน",["刘|这是杨同乐吗？他怎么跟白家月在一起？|นี่ใช่หยางทงเล่อไหม ทำไมเขาอยู่กับไป๋เจียเยว่ล่ะ","雪|他不是杨同乐，他叫李文，是白家月的好朋友。|เขาไม่ใช่ทงเล่อ ชื่อหลี่เหวิน เป็นเพื่อนสนิทของเจียเยว่","刘|我还以为是同乐呢，他们看上去有点儿像。|ฉันนึกว่าเป็นทงเล่อ ทั้งสองคนดูคล้ายกันนิดหน่อย","雪|是长得有点儿像，但是他比同乐高，身高有一米八。|หน้าตาคล้ายกันจริง แต่เขาสูงกว่าทงเล่อ สูงหนึ่งเมตรแปดสิบ","刘|看起来也比同乐瘦一点儿。|ดูแล้วก็ผอมกว่าทงเล่อนิดหน่อย","雪|下个星期家月和李文要来北京，我去机场接他们。|สัปดาห์หน้าเจียเยว่กับหลี่เหวินจะมาปักกิ่ง ฉันจะไปรับที่สนามบิน","刘|他们哪天到北京？我跟你一起去机场接他们吧。|พวกเขาถึงปักกิ่งวันไหน ฉันไปรับที่สนามบินกับคุณด้วย"]],
+["课文2 · ที่จุดรับกระเป๋า",["月|我的行李怎么还没出来？是不是丢了？|ทำไมกระเป๋าฉันยังไม่ออกมา หรือว่าหายไปแล้ว","文|你的行李箱是什么样的？|กระเป๋าเดินทางของคุณหน้าตาเป็นยังไง","月|是一个黑色的箱子，上面写着我的名字和电话号码。|เป็นกระเป๋าสีดำ ข้างบนเขียนชื่อและเบอร์โทรของฉันไว้","文|我好像在哪儿看到过这个箱子，是不是有人拿错了？|เหมือนฉันเคยเห็นกระเป๋าใบนี้ที่ไหนสักแห่ง หรือจะมีคนหยิบผิด","月|我们快找谁问一下吧，箱子里有不少重要的东西。|รีบหาใครสักคนถามกันเถอะ ในกระเป๋ามีของสำคัญเยอะ","文|别着急，我们拿着护照和机票，去服务台问问吧。|อย่าร้อนใจ เราถือพาสปอร์ตกับตั๋วเครื่องบินไปถามที่เคาน์เตอร์บริการกัน"]],
+["课文3 · รอที่ห้องโถงขาเข้า",["刘|飞机早就到了，你看见白家月他们了吗？|เครื่องบินถึงนานแล้ว คุณเห็นเจียเยว่กับพวกเขาไหม","雪|没有，他们应该快出来了。|ยังไม่เห็น พวกเขาน่าจะใกล้ออกมาแล้ว","刘|我们站到中间去吧，这样他们好找一些。|เรายืนไปตรงกลางกันเถอะ แบบนี้พวกเขาจะหาเราง่ายขึ้น","雪|你看那个高个子的人是李文吗？|ดูคนตัวสูงคนนั้นสิ ใช่หลี่เหวินไหม","刘|你说的是哪个？那个穿着黑衣服的短头发的年轻人？|คุณหมายถึงคนไหน คนหนุ่มผมสั้นที่ใส่เสื้อดำน่ะหรือ","雪|对，那个人就是李文！你看，家月在他后面呢。|ใช่ คนนั้นแหละหลี่เหวิน ดูสิ เจียเยว่อยู่ข้างหลังเขา"]],
+["课文4 · ไดอารี่ของหลี่เหวิน",["文|昨天我到北京了。|เมื่อวานฉันมาถึงปักกิ่งแล้ว","文|虽然路上花了十几个小时，但是跟家月坐在一起，我觉得时间过得很快。|แม้เดินทางสิบกว่าชั่วโมง แต่ได้นั่งกับเจียเยว่ ฉันรู้สึกว่าเวลาผ่านไปเร็วมาก","文|到机场的时候，家月发现行李箱不见了，我带她去服务台，帮助她找到了行李箱。|ตอนถึงสนามบิน เจียเยว่พบว่ากระเป๋าหาย ฉันพาเธอไปเคาน์เตอร์บริการ ช่วยหาจนเจอ","文|走出机场的时候，已经八点多了，我们一出来就看见了王老师的姐姐，她看起来比照片上年轻。|ตอนออกจากสนามบินก็แปดโมงกว่าแล้ว พอออกมาก็เห็นพี่สาวอาจารย์หวัง เธอดูอ่อนกว่าในรูป","文|晚上，一雪姐带我们去吃了一家很好吃的中国菜。|ตอนเย็น พี่อี้เสวี่ยพาเราไปกินอาหารจีนร้านที่อร่อยมาก"]]],
+2:[["课文1 · สั่งอาหาร",["雪|家月、李文，你们看看菜单，想吃点儿什么？|เจียเยว่ หลี่เหวิน ลองดูเมนูสิ อยากกินอะไรบ้าง","文|谢谢一雪姐，我都可以，你们点吧。|ขอบคุณพี่อี้เสวี่ย ผมอะไรก็ได้ พวกคุณสั่งเลย","月|飞了这么远，现在还真是又饿又渴。|บินมาไกลขนาดนี้ ตอนนี้ทั้งหิวทั้งกระหายจริงๆ","雪|那多点点儿，别客气。你们喝什么饮料？|งั้นสั่งเยอะๆ อย่าเกรงใจ จะดื่มอะไรกัน","月|好久没喝中国茶，也好久没吃饺子了。我想喝绿茶、吃饺子，可以吗？|ไม่ได้ดื่มชาจีนและกินเกี๊ยวมานานแล้ว ฉันอยากดื่มชาเขียวกับกินเกี๊ยว ได้ไหม","雪|没问题。你们看看还想吃什么。|ได้เลย ลองดูว่ายังอยากกินอะไรอีก"]],
+["课文2 · ระหว่างทานข้าว",["雪|服务员，再给我们拿一双筷子、一个勺子和一个碗。|น้องคะ ขอตะเกียบอีกหนึ่งคู่ ช้อนหนึ่งอัน และชามหนึ่งใบ","服|好的，请等一下，我马上去拿。|ได้ครับ รอสักครู่ เดี๋ยวผมไปเอามาให้","雪|这家饭馆的服务很热情，菜也都做得很好吃。你们尝尝，看看喜不喜欢这些菜。|ร้านนี้บริการอบอุ่น อาหารก็อร่อยทุกอย่าง ลองชิมดูว่าชอบไหม","月|哪个菜都好吃。您点的这些菜真不错。|จานไหนก็อร่อย อาหารที่พี่สั่งดีจริงๆ","雪|这里的饭菜又便宜又好吃，我们经常来，服务员都记住我们爱吃的菜了。|อาหารที่นี่ทั้งถูกทั้งอร่อย เรามาบ่อย พนักงานจำเมนูที่เราชอบได้หมด","服|王姐，您经常来吃饭，今天送您一些水果，请慢用。|พี่หวัง คุณมาทานบ่อย วันนี้ขอมอบผลไม้ เชิญทานตามสบายค่ะ"]],
+["课文3 · คุยเรื่องเดลิเวอรี",["月|这个鸡肉饭太好吃了，我要再来吃一次。|ข้าวหน้าไก่จานนี้อร่อยมาก ฉันต้องมากินอีกครั้ง","文|你可以拿走这张菜单，看看下次还吃点儿什么。|เอาเมนูใบนี้กลับไปได้ ดูว่าครั้งหน้าจะกินอะไรอีก","雪|不用拿菜单，在手机上就能看到，也可以选好了让他们给你送。|ไม่ต้องเอาเมนูไป ดูในมือถือได้ เลือกเสร็จแล้วให้เขาส่งให้ก็ได้","月|他们家还能送外卖？|ร้านนี้ส่งเดลิเวอรีด้วยหรือ","雪|对，现在很多饭馆都能送外卖，想吃什么就点什么。|ใช่ ตอนนี้ร้านอาหารหลายร้านส่งเดลิเวอรีได้ อยากกินอะไรก็สั่ง","月|那真是太方便了！|แบบนั้นสะดวกมากเลย"]],
+["课文4 · ไดอารี่ของหลี่เหวิน",["文|这些年在国外，我很少自己做饭。|หลายปีที่อยู่ต่างประเทศ ฉันแทบไม่ได้ทำอาหารเอง","文|早饭我吃一个面包，有时候吃一块蛋糕，再喝一杯咖啡。|มื้อเช้ากินขนมปังหนึ่งก้อน บางครั้งกินเค้กหนึ่งชิ้น แล้วดื่มกาแฟหนึ่งแก้ว","文|午饭和晚饭也都在外面吃。|มื้อเที่ยงและมื้อเย็นก็กินข้างนอกทั้งหมด","文|快要考试的时候又忙又累，没时间出去吃饭，家里又什么吃的都没有，我可能好几天只吃方便面。|ช่วงใกล้สอบทั้งยุ่งทั้งเหนื่อย ไม่มีเวลาออกไปกินข้าว ที่บ้านก็ไม่มีอะไรกินเลย บางทีกินแต่บะหมี่กึ่งสำเร็จรูปหลายวัน","文|现在回到中国了，每天能吃到妈妈做的饭，我真是太高兴了！|ตอนนี้กลับจีนแล้ว ได้กินอาหารที่แม่ทำทุกวัน ฉันดีใจมากจริงๆ","文|有时候妈妈只做几个简单的菜，我也非常爱吃，因为什么都没有妈妈做的饭好吃。|บางครั้งแม่ทำแค่กับข้าวง่ายๆ ไม่กี่อย่าง ฉันก็ชอบมาก เพราะไม่มีอะไรอร่อยเท่าอาหารที่แม่ทำ"]]]};
+const A={1:{d:['1-1','1-3','1-5','1-7'],v:['1-2','1-4','1-6','1-8'],c:[7,9,6,5]},2:{d:['2-1','2-3','2-5','2-7'],v:['2-2','2-4','2-6','2-8'],c:[7,11,6,4]}};
+document.addEventListener('play',e=>{if(e.target.tagName!=='AUDIO')return;document.querySelectorAll('audio').forEach(a=>a!==e.target&&a.pause());stop()},true);
+const PT={刘:.85,雪:1.3,月:1.4,文:.95,服:1.1};
+const ruby=s=>{try{const a=pinyinPro.pinyin(s,{type:'array'}),c=[...s];if(a.length!==c.length)return s;return c.map((h,i)=>/[\u4e00-\u9fff]/.test(h)?`<ruby>${h}<rt>${a[i]}</rt></ruby>`:h).join('')}catch(e){return s}};
+let tok=0;
+function stop(){tok++;if('speechSynthesis' in window)speechSynthesis.cancel();document.querySelectorAll('.ln.now').forEach(x=>x.classList.remove('now'))}
+function speak(ln,cb){const t=tok,u=new SpeechSynthesisUtterance(ln.dataset.z);u.lang='zh-CN';u.rate=.8;u.pitch=PT[ln.dataset.s]||1;
+ const v=speechSynthesis.getVoices().find(v=>/^zh/i.test(v.lang));if(v)u.voice=v;ln.classList.add('now');
+ u.onend=u.onerror=()=>{ln.classList.remove('now');if(t===tok&&cb)cb()};speechSynthesis.speak(u)}
+const m=document.getElementById('m');
+function render(n){
+ document.body.dataset.l=n;const d=D[n];let sc=0,ans=0;
+ const words=d.v.split(';').map(s=>s.split('|'));
+ m.innerHTML=`<h2 class="zh">第${n}课 ${d.zh}</h2><ul class="goal">${d.goal.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <h2>เนื้อเรื่อง 4 ตอน</h2><div class="st">${d.story.map((s,i)=>`<b>课文${i+1}</b><span>${s}</span>`).join('')}</div>
+ <h2>บทสนทนา</h2>
+ <div class="bar"><button class="tg" id="dp" aria-pressed="true">พินอิน</button><button class="tg" id="dt" aria-pressed="false">คำแปลไทยทั้งหมด</button></div>
+ <p class="hint">แตะประโยคภาษาจีนเพื่อดูคำแปลทีละประโยค · เครื่องเล่นใต้ชื่อตอนคือเสียงจริงจากหนังสือ (ทั้งตอน) ส่วนปุ่ม 🔊 ใช้เสียงอ่านภาษาจีนของเครื่องเพื่อฟังทีละประโยค</p>
+ <div id="dl" class="py">${T[n].map((x,i)=>`<section class="tx"><h3>${x[0]}<button class="pl">▶ เสียงเครื่อง</button><button class="pl st0">■ หยุด</button></h3><audio controls preload="metadata" src="${A[n].d[i]}.mp3" aria-label="เสียงจริง ${x[0]}"></audio>${x[1].map(l=>{const [s,z,t]=l.split('|');return `<div class="ln" data-s="${s}" data-z="${z}"><b class="sp">${N[s]||'李文 (日记)'}</b><div class="zl zh">${ruby(z)}</div><button class="sd" aria-label="ฟังเสียง">🔊</button><div class="th">${t}</div></div>`}).join('')}</section>`).join('')}</div>
+ <h2>คำศัพท์ใหม่ (${words.length} คำ) · แตะการ์ดเพื่อดูความหมาย</h2>
+ <div class="va">${(()=>{let k=0;return A[n].c.map((c,i)=>{const s=k+1;k+=c;return `<label>เสียงคำศัพท์ 课文${i+1} (คำที่ ${s}–${k})<audio controls preload="metadata" src="${A[n].v[i]}.mp3"></audio></label>`}).join('')})()}</div>
+ <div class="bar"><button class="tg" id="ta" aria-pressed="false">แสดงความหมายทั้งหมด</button><button class="tg" id="tp" aria-pressed="false">ซ่อนพินอิน</button></div>
+ <div class="grid" id="gr">${words.map(w=>`<button class="c"><div class="h zh">${w[0]}</div><div class="p">${w[1]}</div><div class="t">${w[2]}</div></button>`).join('')}</div>
+ <h2>ไวยากรณ์</h2>${d.g.map(g=>`<div class="g"><h3>${g[0]}</h3><div>${g[1]}</div><ul>${g[2].map(e=>{const [a,b]=e.split('|');return `<li><span class="zh">${a}</span><span>${b}</span></li>`}).join('')}</ul></div>`).join('')}
+ <h2>ทดสอบตัวเอง <span id="sc"></span></h2>${d.q.map((q,i)=>`<div class="q" data-i="${i}"><p class="zh">${i+1}. ${q[0]}</p><div class="os">${q[1].map((o,j)=>`<button class="o zh" data-j="${j}">${o}</button>`).join('')}</div><div class="ex">${q[3]}</div></div>`).join('')}`;
+ const dl=document.getElementById('dl');
+ [['dp','py'],['dt','tt']].forEach(([id,c])=>{const b=document.getElementById(id);b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);dl.classList.toggle(c,on)}});
+ if(!window.pinyinPro){const b=document.getElementById('dp');b.disabled=true;b.textContent='พินอิน (ต้องออนไลน์)'}
+ if(!('speechSynthesis' in window))dl.querySelectorAll('.sd,.pl').forEach(b=>b.hidden=true);
+ dl.onclick=e=>{const s=e.target.closest('.sd'),p=e.target.closest('.pl'),z=e.target.closest('.zl');
+  if(s){stop();speak(s.closest('.ln'))}
+  else if(p){stop();if(p.classList.contains('st0'))return;const ls=[...p.closest('.tx').querySelectorAll('.ln')];let i=0;(function nx(){if(i<ls.length)speak(ls[i++],nx)})()}
+  else if(z)z.closest('.ln').classList.toggle('on')};
+ const gr=document.getElementById('gr');
+ gr.onclick=e=>{const c=e.target.closest('.c');if(c)c.classList.toggle('on')};
+ document.getElementById('ta').onclick=e=>{const b=e.currentTarget;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);gr.classList.toggle('all',on)};
+ document.getElementById('tp').onclick=e=>{const b=e.currentTarget;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);gr.classList.toggle('hp',on)};
+ m.querySelectorAll('.q').forEach(box=>box.onclick=e=>{
+  const o=e.target.closest('.o');if(!o||box.classList.contains('done'))return;
+  const q=d.q[box.dataset.i],j=+o.dataset.j;box.classList.add('done');ans++;
+  box.querySelectorAll('.o').forEach((b,k)=>{if(k===q[2])b.classList.add('r');});
+  if(j===q[2])sc++;else o.classList.add('w');
+  document.getElementById('sc').textContent=`คะแนน ${sc}/${d.q.length}`+(ans===d.q.length?' · ครบแล้ว':'');
+ });
+}
+const btns=document.querySelectorAll('nav button');
+function go(n){stop();btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==n));render(n);window.scrollTo(0,0)}
+btns.forEach(b=>b.onclick=()=>go(b.dataset.n));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(2);if(e.key==='ArrowLeft')go(1)});
+render(1);
+</script>
+</body>
+</html>
